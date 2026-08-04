@@ -1,5 +1,6 @@
 const menu = document.querySelector('.menu');
 const nav = document.querySelector('.nav');
+document.documentElement.classList.add('js');
 
 menu?.addEventListener('click', () => {
   const open = nav.classList.toggle('open');

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Коллекция косметики Prana</title><desc id="desc">Флаконы натуральной косметики на фоне тропической зелени и теплого солнца</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8ea88f"/><stop offset="1" stop-color="#244f3c"/></linearGradient>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#4b2518"/><stop offset=".48" stop-color="#a85f32"/><stop offset="1" stop-color="#351a13"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="18" dy="26" stdDeviation="20" flood-opacity=".28"/></filter>
+  </defs>
+  <rect width="960" height="1080" fill="url(#bg)"/><circle cx="310" cy="270" r="250" fill="#e4df55" opacity=".94"/>
+  <g opacity=".5" fill="#183c2f"><path d="M0 795C123 668 168 469 112 260c184 128 230 333 119 536z"/><path d="M960 255C773 361 713 593 779 847h181z"/></g>
+  <g fill="none" stroke="#d7dbc6" stroke-width="4" opacity=".45"><path d="M88 1020C212 746 272 499 246 210"/><path d="M238 363 76 263M245 470l151-145M220 620 49 511M205 724l173-122"/></g>
+  <ellipse cx="550" cy="963" rx="330" ry="68" fill="#122d24" opacity=".22"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(290 408)"><rect x="112" y="0" width="115" height="91" rx="8" fill="#20231f"/><path d="M82 72h175l25 460q3 60-57 60H115q-58 0-54-60z" fill="url(#glass)"/><rect x="82" y="220" width="198" height="228" rx="4" fill="#f2ead7"/><text x="181" y="263" fill="#173c31" font-family="Arial" font-size="17" letter-spacing="7" text-anchor="middle">PRANA</text><text x="181" y="332" fill="#173c31" font-family="Georgia" font-size="25" text-anchor="middle">TAMARIND</text><text x="181" y="362" fill="#173c31" font-family="Georgia" font-size="25" text-anchor="middle">BODY OIL</text><path d="M148 392c32-55 61-55 66 0-29-17-38-17-66 0" fill="#dbe64b"/></g>
+    <g transform="translate(620 550)"><rect x="24" y="0" width="118" height="64" rx="8" fill="#d4cab2"/><path d="M5 54h156l12 337q2 40-37 40H39Q0 431 2 391z" fill="#f5efdf"/><text x="84" y="118" fill="#173c31" font-family="Arial" font-size="13" letter-spacing="5" text-anchor="middle">PRANA</text><text x="84" y="208" fill="#173c31" font-family="Georgia" font-size="20" text-anchor="middle">LOTUS</text><text x="84" y="234" fill="#173c31" font-family="Georgia" font-size="20" text-anchor="middle">BODY MILK</text><circle cx="84" cy="293" r="31" fill="none" stroke="#e77755" stroke-width="2"/></g>
+  </g>
+  <g fill="#cf714e"><path d="M803 878c-118-105-143-234-74-386 60 138 83 266 74 386z"/><path d="M793 791c77-101 128-141 167-150v118z"/></g>
+</svg>
