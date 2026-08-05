@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PRANA SPA — натуральная тайская косметика, скрабы и маски для домашних spa-ритуалов." />
+    <title>PRANA SPA — тайская spa-косметика</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Tenor+Sans&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Оригинальная PRANA SPA из Таиланда <span>·</span> доставка по России <span>·</span> бесплатная доставка от 5 000 ₽</div>
+    <header class="header">
+      <a class="logo" href="#top" aria-label="PRANA SPA, на главную"><img src="./assets/prana-logo.svg" alt="PRANA SPA" /></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#ritual">Ритуалы</a>
+        <a href="#ingredients">Составы</a>
+        <a href="#story">О бренде</a>
+      </nav>
+      <div class="actions">
+        <a class="ghost-link" href="#catalog">Выбрать уход</a>
+        <button class="bag" aria-label="Корзина, 2 товара">Корзина <b>2</b></button>
+        <button class="menu" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">Thai spa cosmetics</p>
+          <h1>Домашний spa-ритуал с энергией Таиланда</h1>
+          <p class="lead">PRANA SPA соединяет тропические ингредиенты, чувственные ароматы и мягкие текстуры для ухода, который выглядит премиально и ощущается как отпуск.</p>
+          <div class="hero__cta">
+            <a href="#catalog" class="primary-btn">Смотреть коллекцию <span>↗</span></a>
+            <a href="#ritual" class="secondary-link">Собрать ритуал</a>
+          </div>
+          <div class="hero__proof">
+            <span>Скрабы и маски</span>
+            <span>Ароматы mango, truffle, chocolate</span>
+            <span>Для лица, тела и волос</span>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <img src="./assets/prana-hero.svg" alt="" />
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Преимущества PRANA SPA">
+        <div class="marquee__track">
+          <span>Создано в Таиланде</span><b>✦</b><span>spa-ритуалы дома</span><b>✦</b><span>тропические экстракты</span><b>✦</b><span>премиальные текстуры</span><b>✦</b>
+          <span>Создано в Таиланде</span><b>✦</b><span>spa-ритуалы дома</span><b>✦</b><span>тропические экстракты</span><b>✦</b><span>премиальные текстуры</span><b>✦</b>
+        </div>
+      </section>
+
+      <section class="section catalog" id="catalog">
+        <div class="section-head">
+          <p class="eyebrow">Коллекция</p>
+          <h2>Средства, которые хочется оставить на полке</h2>
+          <a href="#">Весь каталог <span>↗</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card card-mango"><div class="product-art"><span class="product-badge">bestseller</span><div class="pack pouch"><small>PRANA SPA</small><strong>GREEN MANGO</strong><em>body scrub</em></div></div><div class="product-info"><p>Скраб для тела</p><h3>Зелёное манго</h3><span>Сочный тонус и гладкость кожи</span></div></article>
+          <article class="product-card card-truffle"><div class="product-art"><span class="product-badge">premium</span><div class="pack jar"><small>PRANA SPA</small><strong>TRUFFLE</strong><em>body mask</em></div></div><div class="product-info"><p>Маска для тела</p><h3>Трюфель</h3><span>Питательная spa-текстура</span></div></article>
+          <article class="product-card card-choco"><div class="product-art"><span class="product-badge">ritual</span><div class="pack sachet"><small>PRANA SPA</small><strong>CHOCOLATE</strong><em>body scrub</em></div></div><div class="product-info"><p>Скраб для тела</p><h3>Шоколад</h3><span>Тёплый аромат и мягкое обновление</span></div></article>
+          <article class="product-card card-face"><div class="product-art"><span class="product-badge">new</span><div class="pack tube"><small>PRANA SPA</small><strong>FACE MASK</strong><em>glow care</em></div></div><div class="product-info"><p>Маска для лица</p><h3>Сияние и баланс</h3><span>Деликатный уход после очищения</span></div></article>
+        </div>
+      </section>
+
+      <section class="ritual" id="ritual">
+        <div class="ritual__image"><img src="./assets/prana-ritual.svg" alt="PRANA SPA ritual products with tropical botanicals" /></div>
+        <div class="ritual__copy"><p class="eyebrow">Философия ухода</p><h2>Не просто косметика — красивый сценарий вечера</h2><p>Скраб, маска, масло и аромат становятся последовательностью: разогреть кожу, обновить, напитать и замедлиться. Такой дизайн страницы поддерживает ощущение дорогого spa-продукта, а не случайного магазина.</p><div class="ritual-steps"><span>01 Очищение</span><span>02 Скраб</span><span>03 Маска</span><span>04 Аромат</span></div></div>
+      </section>
+
+      <section class="ingredients section" id="ingredients">
+        <p class="eyebrow">Ингредиенты</p>
+        <h2>Манго, кокос, шоколад и травяные экстракты в эстетике современного Таиланда</h2>
+        <div class="ingredient-list"><span>green mango</span><span>truffle</span><span>chocolate</span><span>coconut</span><span>herbal complex</span><span>rice glow</span></div>
+      </section>
+
+      <section class="quote" id="story"><p>PRANA SPA — это красота как состояние: чистая кожа, спокойное тело и ощущение тропического света.</p><span>ปราณา</span></section>
+    </main>
+
+    <footer class="footer">
+      <img src="./assets/prana-logo.svg" alt="PRANA SPA" />
+      <p>Тайская spa-косметика для тела, лица и волос.</p>
+      <div><a href="#catalog">Каталог</a><a href="#ritual">Ритуалы</a><a href="#ingredients">Составы</a></div>
+      <small>© 2026 PRANA SPA</small>
+    </footer>
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
