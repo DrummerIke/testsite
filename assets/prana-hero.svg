@@ -1,23 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 840" role="img" aria-labelledby="title desc">
-  <title id="title">PRANA SPA premium tropical cosmetic composition</title>
-  <desc id="desc">A refined composition of PRANA SPA pouches, jars, tropical leaves, sun disks and warm Thai spa colors.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+  <title id="title">PRANA SPA refined product still life</title>
+  <desc id="desc">A refined still life of PRANA SPA body scrub, mask jar and cosmetic tube with soft Thai spa botanicals.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#9f624c"/><stop offset=".46" stop-color="#b99a62"/><stop offset="1" stop-color="#10241e"/></linearGradient>
-    <linearGradient id="amber" x1="0" x2="1"><stop stop-color="#5c2f17"/><stop offset=".55" stop-color="#9e5a27"/><stop offset="1" stop-color="#381d10"/></linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="34" stdDeviation="28" flood-color="#14382f" flood-opacity=".28"/></filter>
+    <linearGradient id="glass" x1="0" x2="1"><stop stop-color="#4f2d1e"/><stop offset=".52" stop-color="#95623d"/><stop offset="1" stop-color="#2b1912"/></linearGradient>
+    <linearGradient id="cream" x1="0" x2="1"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#e9dcc4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#0b1f1a" flood-opacity=".28"/></filter>
   </defs>
-  <rect width="1120" height="840" fill="url(#bg)"/>
-  <circle cx="412" cy="60" r="205" fill="#c8bf7a" opacity=".88"/>
-  <circle cx="545" cy="272" r="185" fill="#d7c985"/>
-  <path d="M780 0c-82 179-60 382 47 533h293V67C1017 104 898 200 870 420c-26-113-57-235-90-420Z" fill="#0f261f" opacity=".63"/>
-  <path d="M0 0h364c-7 186-70 380-188 532H0Z" fill="#8f5744" opacity=".74"/>
+  <g opacity=".7"><circle cx="430" cy="256" r="182" fill="#b99a62" opacity=".28"/><circle cx="585" cy="214" r="120" fill="#c8bf7a" opacity=".24"/><path d="M702 64c-50 108-51 220 0 337 40-128 80-240 147-337Z" fill="#10241e" opacity=".58"/><path d="M60 520c95-64 202-88 323-73" fill="none" stroke="#fbf4e6" stroke-width="2" opacity=".34"/></g>
   <g filter="url(#shadow)">
-    <path d="M628 278h139l26 359H601Z" fill="url(#amber)"/><rect x="582" y="430" width="238" height="236" rx="9" fill="#f8efdc"/><text x="701" y="489" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="12" fill="#142820">PRANA</text><text x="701" y="572" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#142820">GREEN</text><text x="701" y="622" text-anchor="middle" font-family="Georgia, serif" font-size="42" fill="#142820">MANGO</text><path d="M662 641c38-48 88-45 116 0-39-18-77-17-116 0Z" fill="#c8bf7a"/>
-    <rect x="845" y="386" width="176" height="282" rx="18" fill="#faf0dc"/><path d="M895 322c57 109 71 202 37 278-59-77-70-172-37-278Z" fill="#9f624c"/><text x="933" y="484" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="8" fill="#142820">PRANA</text><text x="933" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#142820">TRUFFLE</text><circle cx="905" cy="637" r="37" fill="none" stroke="#a96950" stroke-width="4"/>
-    <path d="M419 620c18-155 15-300-10-437h107c-28 141-33 286-12 437Z" fill="#faf0dc"/><path d="M410 183c17-31 96-31 112 0" fill="#163d32"/><text x="463" y="318" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="9" fill="#142820">PRANA</text><text x="463" y="414" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#142820">SPA</text><text x="463" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9f624c">BODY SCRUB</text>
+    <g transform="translate(390 110)"><rect x="46" y="58" width="126" height="330" rx="54" fill="url(#cream)"/><path d="M61 64c21-30 86-30 108 0" fill="#10241e"/><text x="110" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="10" fill="#142820">PRANA</text><text x="110" y="234" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#142820">SPA</text><text x="110" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="5" fill="#9f624c">BODY SCRUB</text></g>
+    <g transform="translate(250 250)"><path d="M26 28h190l21 205H5Z" fill="url(#glass)"/><rect x="-8" y="100" width="258" height="160" rx="18" fill="#fbf4e6"/><text x="121" y="148" text-anchor="middle" font-family="Georgia, serif" font-size="20" letter-spacing="12" fill="#142820">PRANA</text><text x="121" y="203" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#142820">GREEN MANGO</text><path d="M80 222c38-28 80-28 120 0-40-12-80-12-120 0Z" fill="#b99a62"/></g>
+    <g transform="translate(592 280)"><rect x="0" y="44" width="172" height="178" rx="24" fill="#fbf4e6"/><rect x="24" y="0" width="124" height="56" rx="20" fill="url(#glass)"/><text x="86" y="94" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="9" fill="#142820">PRANA</text><text x="86" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#142820">TRUFFLE</text><circle cx="86" cy="198" r="32" fill="none" stroke="#9f624c" stroke-width="4" opacity=".9"/></g>
   </g>
-  <path d="M928 608c35 18 62 56 79 114M987 639c26-3 53-16 81-40M1005 677c22 0 48-9 78-27M1020 715c17 0 40-8 69-25" fill="none" stroke="#faf0dc" stroke-width="1.4"/>
-  <path d="M314 52c44 132 76 285 23 495M295 146c-50-29-92-61-126-97M308 444c-55-42-104-78-147-108M340 564c55-45 100-96 136-154" fill="none" stroke="#f8efdc" stroke-width="6" opacity=".28"/>
-  <rect x="250" y="590" width="206" height="88" fill="#fbf4e6" opacity=".94"/><text x="278" y="625" font-family="Arial, sans-serif" font-size="13" fill="#142820">01</text><text x="316" y="642" font-family="Georgia, serif" font-size="19" fill="#142820">Чистые составы</text>
-  <text x="1040" y="130" writing-mode="tb" font-family="Georgia, serif" font-size="62" fill="#fbf4e6" opacity=".8">ปราณา</text>
+  <g fill="none" stroke="#fbf4e6" stroke-width="1.4" opacity=".56"><path d="M710 480c50 28 92 54 126 78M754 506c35 2 70-5 105-23M780 540c28 0 56-8 84-25"/><path d="M206 156c38 30 76 58 114 83M224 276c44 24 86 52 126 84"/></g>
+  <text x="815" y="140" writing-mode="tb" font-family="Georgia, serif" font-size="44" fill="#fbf4e6" opacity=".55">ปราณา</text>
 </svg>
