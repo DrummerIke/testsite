@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 84" role="img" aria-labelledby="title desc">
+  <title id="title">PRANA SPA</title>
+  <desc id="desc">Wordmark for PRANA SPA Thai cosmetics</desc>
+  <rect width="280" height="84" fill="none"/>
+  <text x="140" y="36" text-anchor="middle" fill="#142820" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12">PRANA</text>
+  <text x="140" y="58" text-anchor="middle" fill="#142820" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="4">SPA COSMETICS</text>
+  <path d="M71 67c20 8 42 12 69 12s49-4 69-12" fill="none" stroke="#b99a62" stroke-width="2" stroke-linecap="round"/>
+</svg>
